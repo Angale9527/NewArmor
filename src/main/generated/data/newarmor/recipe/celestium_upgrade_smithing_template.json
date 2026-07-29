@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "L": "minecraft:lapis_lazuli",
+    "N": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "pattern": [
+    "LDL",
+    "DND",
+    "LDL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "newarmor:celestium_upgrade_smithing_template"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "newarmor:item/celestium_upgrade_smithing_template"
+  }
+}

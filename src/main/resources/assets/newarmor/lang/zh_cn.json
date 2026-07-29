@@ -1,0 +1,13 @@
+{
+  "itemGroup.newarmor.newarmor": "NewArmor",
+  "item.newarmor.celestium_helmet": "天晶头盔",
+  "item.newarmor.celestium_chestplate": "天晶胸甲",
+  "item.newarmor.celestium_leggings": "天晶护腿",
+  "item.newarmor.celestium_boots": "天晶靴子",
+  "item.newarmor.celestium_ingot": "天晶锭",
+  "item.newarmor.celestium_upgrade_smithing_template": "天晶升级模板",
+  "item.newarmor.smithing_template.celestium_upgrade.applies_to": "下界合金盔甲",
+  "item.newarmor.smithing_template.celestium_upgrade.ingredients": "天晶锭",
+  "item.newarmor.smithing_template.celestium_upgrade.base_slot_description": "放入下界合金盔甲",
+  "item.newarmor.smithing_template.celestium_upgrade.additions_slot_description": "放入天晶锭"
+}

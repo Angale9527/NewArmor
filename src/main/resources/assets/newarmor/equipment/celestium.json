@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "newarmor:celestium"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "newarmor:celestium"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "itemGroup.newarmor.newarmor": "NewArmor",
+  "item.newarmor.celestium_helmet": "Celestium Helmet",
+  "item.newarmor.celestium_chestplate": "Celestium Chestplate",
+  "item.newarmor.celestium_leggings": "Celestium Leggings",
+  "item.newarmor.celestium_boots": "Celestium Boots",
+  "item.newarmor.celestium_ingot": "Celestium Ingot",
+  "item.newarmor.celestium_upgrade_smithing_template": "Celestium Upgrade Smithing Template",
+  "item.newarmor.smithing_template.celestium_upgrade.applies_to": "Netherite Armor",
+  "item.newarmor.smithing_template.celestium_upgrade.ingredients": "Celestium Ingot",
+  "item.newarmor.smithing_template.celestium_upgrade.base_slot_description": "Add netherite armor",
+  "item.newarmor.smithing_template.celestium_upgrade.additions_slot_description": "Add Celestium Ingot"
+}

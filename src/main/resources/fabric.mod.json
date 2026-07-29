@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "newarmor",
+	"version": "${version}",
+	"name": "NewArmor",
+	"description": "添加了一些新盔甲",
+	"authors": [
+		"Angale9527"
+	],
+	"contact": {
+		"homepage": "https://github.com/Angale9527",
+		"sources": "https://github.com/Angale9527/NewArmor"
+	},
+	"license": "MIT",
+	"icon": "assets/newarmor/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.angale9527.newarmor.NewArmor"
+		],
+		"client": [
+			"com.angale9527.newarmor.client.NewArmorClient"
+		],
+		"fabric-datagen": [
+			"com.angale9527.newarmor.client.NewArmorDataGenerator"
+		]
+	},
+	"accessWidener": "newarmor.accesswidener",
+	"mixins": [
+		"newarmor.mixins.json",
+		{
+			"config": "newarmor.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

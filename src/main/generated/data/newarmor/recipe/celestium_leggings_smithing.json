@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "newarmor:celestium_ingot",
+  "base": "minecraft:netherite_leggings",
+  "result": {
+    "id": "newarmor:celestium_leggings"
+  },
+  "template": "newarmor:celestium_upgrade_smithing_template"
+}
